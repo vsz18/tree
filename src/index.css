@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+.react-flow__node {
+  cursor: pointer;
+}
+
+.react-flow__node.selected {
+  box-shadow: none;
+}
+
+.react-flow__edge-path {
+  stroke-width: 1.5;
+}
+
+.react-flow__edge.marriage-line .react-flow__edge-path {
+  stroke: #6366F1;
+  stroke-width: 2;
+}
+
+.dark .react-flow__edge.marriage-line .react-flow__edge-path {
+  stroke: #818CF8;
+}
+
+.react-flow__edge.parent-child-line .react-flow__edge-path {
+  stroke: #9CA3AF;
+  stroke-width: 1.5;
+}
+
+.dark .react-flow__edge.parent-child-line .react-flow__edge-path {
+  stroke: #6B7280;
+}
+
+.react-flow__edge.sibling-bar .react-flow__edge-path {
+  stroke: #D1D5DB;
+  stroke-width: 1.5;
+}
+
+.dark .react-flow__edge.sibling-bar .react-flow__edge-path {
+  stroke: #4B5563;
+}
+
+/* Smooth scrollbar */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #D1D5DB transparent;
+}
+
+.dark * {
+  scrollbar-color: #374151 transparent;
+}
